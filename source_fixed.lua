@@ -1,4 +1,5 @@
--- fixed paragraph added new method
+-- fixed paragraph empty space
+
 local inputservice =	game:GetService("InsertService")
 local tweenservice = game:GetService("TweenService")
 local https = game:GetService("HttpService")
@@ -5978,7 +5979,7 @@ function syde:Init(library)
 					)
 
 					local newDescSize = UDim2.new(1, -20, 0, textSize.Y)
-					local newButtonSize = UDim2.new(Para.Size.X.Scale, Para.Size.X.Offset, 0, textSize.Y + 120) -- Adding extra padding
+					local newButtonSize = UDim2.new(Para.Size.X.Scale, Para.Size.X.Offset, 0, Para.Frame.title.Size.Y.Offset + textSize.Y + 10) -- Adding extra padding
 
 					local descTween = tweenservice:Create(Para.Content, TweenInfo.new(0.3, Enum.EasingStyle.Quint, Enum.EasingDirection.Out), { Size = newDescSize })
 					descTween:Play()
@@ -8782,7 +8783,7 @@ function syde:Init(library)
 				)
 
 				local newDescSize = UDim2.new(1, -20, 0, textSize.Y)
-				local newButtonSize = UDim2.new(Para.Size.X.Scale, Para.Size.X.Offset, 0, textSize.Y + 120) -- Adding extra padding
+				local newButtonSize = UDim2.new(Para.Size.X.Scale, Para.Size.X.Offset, 0, Para.Frame.title.Size.Y.Offset + textSize.Y + 10) -- Adding extra padding
 
 				local descTween = tweenservice:Create(Para.Content, TweenInfo.new(0.3, Enum.EasingStyle.Quint, Enum.EasingDirection.Out), { Size = newDescSize })
 				descTween:Play()
