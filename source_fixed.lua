@@ -1,4 +1,12 @@
 -- fixed paragraph empty space
+--[[
+
+.dP"Y8 Yb  dP 8888b.  888888 
+`Ybo."  YbdP   8I  Yb 88__   
+o.`Y8b   8P    8I  dY 88""   
+8bodP'  dP    8888Y"  888888  v0
+
+]]
 
 local inputservice =	game:GetService("InsertService")
 local tweenservice = game:GetService("TweenService")
@@ -5979,7 +5987,7 @@ function syde:Init(library)
 					)
 
 					local newDescSize = UDim2.new(1, -20, 0, textSize.Y)
-					local newButtonSize = UDim2.new(Para.Size.X.Scale, Para.Size.X.Offset, 0, Para.Frame.title.Size.Y.Offset + textSize.Y + 10) -- Adding extra padding
+					local newButtonSize = UDim2.new(Para.Size.X.Scale, Para.Size.X.Offset, 0, Para.Content.Position.Y.Offset + textSize.Y + 30) -- Adding extra padding
 
 					local descTween = tweenservice:Create(Para.Content, TweenInfo.new(0.3, Enum.EasingStyle.Quint, Enum.EasingDirection.Out), { Size = newDescSize })
 					descTween:Play()
@@ -8783,7 +8791,7 @@ function syde:Init(library)
 				)
 
 				local newDescSize = UDim2.new(1, -20, 0, textSize.Y)
-				local newButtonSize = UDim2.new(Para.Size.X.Scale, Para.Size.X.Offset, 0, Para.Frame.title.Size.Y.Offset + textSize.Y + 10) -- Adding extra padding
+				local newButtonSize = UDim2.new(Para.Size.X.Scale, Para.Size.X.Offset, 0, Para.Content.Position.Y.Offset + textSize.Y + 30) -- Adding extra padding
 
 				local descTween = tweenservice:Create(Para.Content, TweenInfo.new(0.3, Enum.EasingStyle.Quint, Enum.EasingDirection.Out), { Size = newDescSize })
 				descTween:Play()
